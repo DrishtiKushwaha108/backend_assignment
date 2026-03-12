@@ -1,0 +1,38 @@
+{
+  "WF_MHHJLH": {
+    "id": "WF_MHHJLH",
+    "status": "COMPLETED",
+    "currentStep": 2,
+    "data": {
+      "user": "Alice",
+      "amount": 500
+    },
+    "history": [
+      "VERIFICATION",
+      "CREDIT_CHECK"
+    ]
+  },
+  "WF_XE828": {
+    "id": "WF_XE828",
+    "status": "COMPLETED",
+    "currentStep": 2,
+    "data": {
+      "user": "Alice",
+      "amount": 500
+    },
+    "history": [
+      "VERIFICATION",
+      "CREDIT_CHECK"
+    ]
+  },
+  "WF_PAF8OF": {
+    "id": "WF_PAF8OF",
+    "status": "FAILED",
+    "currentStep": 1,
+    "data": {
+      "user": "Bob",
+      "amount": 5000
+    },
+    "history": []
+  }
+}

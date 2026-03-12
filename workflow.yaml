@@ -1,0 +1,6 @@
+name: "FlowMaster_KYC"
+steps:
+  - name: "VERIFICATION"
+    trigger_topic: "start_verification"
+  - name: "CREDIT_CHECK"
+    trigger_topic: "start_credit_check"
